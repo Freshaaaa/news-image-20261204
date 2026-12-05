@@ -1,5 +1,16 @@
 # NOTES — news-image-20261204
 
+## v13 — second pass (5 Dec 13:36 WIB)
+
+Three more main stories verified and swapped into the briefs, replacing the
+three weakest (Woolworths, India Navy Day, moon rover wheel): EU disburses
+€1.79bn to Ukraine for drones/air defence (EC, 4 Dec); TikTok removes
+migrant-boat posts at Senegal's request (Reuters, 4 Dec); UN: keep humans
+in control of nuclear weapons (AP, 4 Dec — pairs with the Sarov card).
+France poverty 5.6m was checked and DELIBERATELY left out: the report
+broke 1–2 Dec, not 4 Dec — same date discipline as the Nepal toll.
+Still 45 stories, 1024×1024, 324,160 bytes, main.py twice byte-identical.
+
 ## v12 — gap fix (5 Dec 13:28 WIB)
 
 v11 ranked 2276/14,468, judge 97.5940% (10W-2D-0L); the paid bar (top 50)
