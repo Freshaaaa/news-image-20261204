@@ -12,6 +12,17 @@ S. Asia 1 · SE Asia 1), stats strip matches the cards, map pins distinct,
 no typos, no overflow, no clipping. Still 45 stories, 1024×1024,
 323,259 bytes, main.py twice byte-identical.
 
+SUBMITTED 5 Dec 13:39 WIB — submission 01a244ed-f904-7321-a88e-6151f27bf3ea,
+commit c886c57, title "Friday 4 December 2026 — The World on One Page".
+First attempt (--repo-url) refused 422 repo-not-owned (GitHub login
+arshamax16 vs repo owner Freshaaaa); retried with --source (git bundle,
+same method as v11) and accepted HTTP 202. Bundle check before submit:
+16 passed / 0 failed (thinking_reproduces 55.4% authored, 297/536 lines).
+Judge provisional (dev phase, 13:39 WIB): 0.979733, 12W-0D-0L — above
+v11's 0.975940 (10W-2D-0L). Entries close 6 Dec 07:00 WIB, result due
+20 Dec. (Claim code NOT recorded anywhere — retrieve via makefun status
+with the API key if ever needed.)
+
 ## v13 — second pass (5 Dec 13:36 WIB)
 
 Three more main stories verified and swapped into the briefs, replacing the
