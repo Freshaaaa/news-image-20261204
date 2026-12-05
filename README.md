@@ -6,10 +6,10 @@ single 1024×1024 front page.
 - **Hero:** Kyiv marks a day of mourning — 13 killed in the 2–3 December
   strikes (Obolon mall, National Opera; opera bass Oleksandr Melnyk among
   the dead).
-- **12 numbered cards:** Hormuz tanker claim · Kim home at dawn · Nvidia
-  on the Hill · Trump permitting overhaul · González returns · Lavrov tape
-  claim · RBI to 6% · Italy strikes · Gaza force of 500 · Bitcoin two-year
-  low · Bolton sentenced · Duterte testifies.
+- **12 numbered cards:** Hormuz tanker claim · Kim home at dawn · Trump
+  defends Huang · Sarov blast kills 5 · González returns · transcript is
+  fake · RBI to 6% · Papua toll 62 · Gaza force of 500 · Bitcoin two-year
+  low · Bolton sentenced · Houthi strike kills 4.
 - **32 more stories** (14–45) in three columns, each with its source.
 - **Date check:** everything is from Fri 4 Dec 2026. Left out because not
   4 Dec: Buffett dies (Dec 1), Nepal toll 5,366 (Dec 3), November +2.05°C

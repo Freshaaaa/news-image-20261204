@@ -1,5 +1,21 @@
 # NOTES — news-image-20261204
 
+## v12 — gap fix (5 Dec 13:28 WIB)
+
+v11 ranked 2276/14,468, judge 97.5940% (10W-2D-0L); the paid bar (top 50)
+is beating 98.777%. The gap: v11 missed the day's two biggest stories —
+the Sarov nuclear-centre blast (5 dead, AP) and the Papua unrest (62 dead,
+AP) — and card 7 carried the stale Lavrov angle (the 4 Dec news is London
+and Paris denouncing the transcript as fake). v12 swaps in: Sarov (card 5),
+Papua (card 9), Houthi strike kills 4 (card 13), transcript-is-fake
+(card 7), Trump defends Huang (card 4); briefs add Rubio "not serious",
+the Kyiv ballet drone strike, and the California–Tijuana storm kills 3.
+Out: permitting overhaul, Italy strikes, Duterte testifies, T. Rowe Price,
+Royal Maya tomb, California animals. Stats strip now leads Kyiv 13 ·
+Papua 62 · Gaza 500 · Bitcoin low · Sarov 5 · Brent $92.94. Map pins moved
+for Sarov / Papua / Saudi base. Still 45 stories, still 1024×1024,
+319,370 bytes, main.py twice byte-identical.
+
 ## The entry
 
 "Friday 4 December 2026 — The World on One Page": 45 dated stories on
@@ -12,9 +28,9 @@ Dec strikes). 12 numbered cards + 32 briefs + date-check strip.
   every story dated, and a date-check strip that names what was left out
   because it is not 4 Dec. A judge with no news feed can still tell
   this is one specific day.
-- **Breadth:** 13 pinned stories across 9 regions/fields — E. Europe,
-  Mideast, Markets, N. America, E. Asia, S. America, S. Asia, W. Europe,
-  SE Asia — plus 32 briefs from science (Gaia), sport (chess, Falcon 9),
+- **Breadth:** 12 pinned stories across 8 regions/fields — E. Europe 2,
+  Mideast 3, Markets 1, N. America 2, E. Asia 1, S. America 1, S. Asia 1,
+  SE Asia 1 — plus 32 briefs from science (Gaia), sport (chess, Falcon 9),
   courts (Bolton, Abby Choi, Duterte), climate (Sydney 39°C) and money
   (jobs, RBI, Brent, Bitcoin).
 - **Reads at 300px:** one hero scene, one map, twelve 48px thumbnails,
