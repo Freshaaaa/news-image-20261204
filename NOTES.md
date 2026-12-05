@@ -1,5 +1,17 @@
 # NOTES — news-image-20261204
 
+## v14 — zoom fix (5 Dec 13:43 WIB)
+
+Zoom check of v13 found exactly one blemish: card 5's region label
+"RUSSIA · NUCLEAR" wrapped to two lines. Shortened to "RUSSIA" (the card
+text already says "Russia's main nuclear arms research centre"). Everything
+else verified clean at 2x zoom: all 45 stories counted (1 hero + 12 cards
++ 32 briefs, numbered 14–45), regions line matches the cards (E. Europe 2
+· Mideast 3 · Markets 1 · N. America 2 · E. Asia 1 · S. America 1 ·
+S. Asia 1 · SE Asia 1), stats strip matches the cards, map pins distinct,
+no typos, no overflow, no clipping. Still 45 stories, 1024×1024,
+323,259 bytes, main.py twice byte-identical.
+
 ## v13 — second pass (5 Dec 13:36 WIB)
 
 Three more main stories verified and swapped into the briefs, replacing the
